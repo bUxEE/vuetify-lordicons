@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+*.tsbuildinfo
+
+# Local / env
+.env
+.env.*
+!.env.example
+*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs / cache
+*.log
+npm-debug.log*
+.npm
+.cache
+.turbo
+
+# Coverage / test
+coverage/
+.nyc_output/
+
+# Optional: uncomment to ignore lockfile (some libs commit it)
+# package-lock.json

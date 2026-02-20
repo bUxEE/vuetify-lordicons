@@ -1,0 +1,39 @@
+{
+  "name": "@woptima/vuetify-lordicons",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Lordicon integration for Vuetify 3",
+  "sideEffects": false,
+  "main": "./dist/vuetify-lordicons.cjs",
+  "module": "./dist/vuetify-lordicons.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/vuetify-lordicons.js",
+      "require": "./dist/vuetify-lordicons.cjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "peerDependencies": {
+    "vue": "^3",
+    "vuetify": "^3",
+    "lord-icon-element": "*",
+    "lottie-web": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "lord-icon-element": "^4.1.2",
+    "lottie-web": "^5.12.0",
+    "typescript": "^5.3.0",
+    "vite": "^5.0.0",
+    "vue": "^3.4.0",
+    "vuetify": "^3.5.0"
+  },
+  "scripts": {
+    "build": "vite build && tsc -p tsconfig.build.json",
+    "prepublishOnly": "npm run build"
+  }
+}
